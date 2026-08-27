@@ -484,3 +484,16 @@ with st.spinner('Calculando estructura simplicial y Homología Persistente...'):
     except Exception as e:
         st.error(f"Ocurrió un error al procesar el sistema: {e}")
         st.info("Sugerencia: Selecciona el 'Modo Simulado' en el panel lateral si deseas ejecutar el sistema sin conexión a internet.")
+
+# ====================================================================
+# EXPORTS DE NIVEL SUPERIOR (Compatibilidad con WSGI / ASGI / Vercel / Render)
+# ====================================================================
+def handler(environ=None, start_response=None):
+    """Handler compatible con WSGI / ASGI / Serverless runtimes."""
+    if start_response:
+        start_response('200 OK', [('Content-Type', 'text/html; charset=utf-8')])
+        return [b"<h1>Oraculo Topologico</h1><p>Para ver el dashboard interactivo de Streamlit, ejecuta: <code>streamlit run app.py</code></p>"]
+    return None
+
+app = handler
+application = handler
