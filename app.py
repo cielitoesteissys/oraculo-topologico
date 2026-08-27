@@ -262,6 +262,7 @@ with st.sidebar:
         <p style="font-size: 0.88rem; margin-bottom: 0; line-height: 1.5; color:#f1f5f9;">
         • <b>Estefany Nicoll Huaccha Medina</b><br>
         • <b>Cielito Esteissy Saucedo Gutiérrez</b><br>
+        • <b>Fiorela Bueno Quiliche</b><br>
         <span style="color:#94a3b8; font-size:0.82rem;">I.E. "Santa Teresita" – Cajamarca</span>
         </p>
     </div>
